@@ -1,0 +1,10 @@
+{
+  "nombre": "CareerBoom",
+  "url": "https://mcp.careerboom.ai",
+  "descripcion": "Espacio de búsqueda de empleo con 93 herramientas para buscar ofertas, adaptar currículums ATS y cartas de presentación, gestionar candidaturas, calendario de entrevistas, correo dedicado y Auto Apply.",
+  "categoria": "trabajo",
+  "etiquetas": ["empleo", "curriculum", "trabajo", "entrevistas", "productividad"],
+  "autenticacion": "oauth",
+  "web": "https://careerboom.ai/es/es/funciones/conexion-mcp",
+  "idiomas": ["es", "en", "fr", "de", "it", "pt", "ja"]
+}
